@@ -14,7 +14,7 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |               Method |    Mean |    Error |   StdDev |
 |--------------------- |--------:|---------:|---------:|
-| BenchmarkBytecodeFib | 3.019 s | 0.0147 s | 0.0130 s |
+| BenchmarkBytecodeFib | 3.113 s | 0.0620 s | 0.1210 s |
 
 ## Sum
 
@@ -28,8 +28,8 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                          Method |       Mean |    Error |  StdDev |
-|-------------------------------- |-----------:|---------:|--------:|
-|                 BenchmarkAstSum | 6,799.2 ms | 10.46 ms | 9.79 ms |
-| BenchmarkBytecodeGlobalScopeSum | 1,755.0 ms |  1.32 ms | 1.17 ms |
-|  BenchmarkBytecodeLocalScopeSum |   802.5 ms |  0.27 ms | 0.22 ms |
+|                          Method |       Mean |     Error |    StdDev |     Median |
+|-------------------------------- |-----------:|----------:|----------:|-----------:|
+|                 BenchmarkAstSum | 6,570.4 ms | 130.86 ms | 308.45 ms | 6,745.0 ms |
+| BenchmarkBytecodeGlobalScopeSum | 1,541.0 ms |   2.03 ms |   1.80 ms | 1,541.6 ms |
+|  BenchmarkBytecodeLocalScopeSum |   697.0 ms |   0.37 ms |   0.33 ms |   696.9 ms |
