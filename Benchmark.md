@@ -6,16 +6,17 @@
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
 Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
-.NET SDK=6.0.101
-  [Host]     : .NET 6.0.1 (6.0.121.56705), X64 RyuJIT
-  DefaultJob : .NET 6.0.1 (6.0.121.56705), X64 RyuJIT
+.NET SDK=6.0.102
+  [Host]     : .NET 6.0.2 (6.0.222.6406), X64 RyuJIT
+  DefaultJob : .NET 6.0.2 (6.0.222.6406), X64 RyuJIT
 
 
 ```
-|                        Method |           Mean |        Error |       StdDev |
-|------------------------------ |---------------:|-------------:|-------------:|
-|          BenchmarkBytecodeFib |       121.0 μs |      2.23 μs |      4.02 μs |
-| BenchmarkBytecodeRecursiveFib | 3,027,184.4 μs | 14,129.59 μs | 13,216.83 μs |
+|                        Method |           Mean |        Error |        StdDev |         Median |
+|------------------------------ |---------------:|-------------:|--------------:|---------------:|
+|          BenchmarkBytecodeFib |       242.5 μs |      0.56 μs |       0.55 μs |       242.5 μs |
+|       BenchmarkBytecodeForFib |       253.5 μs |      5.03 μs |      14.26 μs |       264.6 μs |
+| BenchmarkBytecodeRecursiveFib | 3,057,719.2 μs | 62,677.49 μs | 184,806.00 μs | 3,008,241.1 μs |
 
 ## Sum
 
@@ -23,14 +24,16 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
 Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
-.NET SDK=6.0.101
-  [Host]     : .NET 6.0.1 (6.0.121.56705), X64 RyuJIT
-  DefaultJob : .NET 6.0.1 (6.0.121.56705), X64 RyuJIT
+.NET SDK=6.0.102
+  [Host]     : .NET 6.0.2 (6.0.222.6406), X64 RyuJIT
+  DefaultJob : .NET 6.0.2 (6.0.222.6406), X64 RyuJIT
 
 
 ```
-|                          Method |       Mean |    Error |   StdDev |
-|-------------------------------- |-----------:|---------:|---------:|
-|                 BenchmarkAstSum | 6,437.4 ms | 16.33 ms | 13.63 ms |
-| BenchmarkBytecodeGlobalScopeSum | 1,560.6 ms |  4.96 ms |  4.14 ms |
-|  BenchmarkBytecodeLocalScopeSum |   711.7 ms |  1.89 ms |  1.67 ms |
+|                             Method |       Mean |    Error |   StdDev |
+|----------------------------------- |-----------:|---------:|---------:|
+|                    BenchmarkAstSum | 6,248.9 ms | 53.07 ms | 49.64 ms |
+|    BenchmarkBytecodeGlobalScopeSum | 1,569.6 ms |  3.44 ms |  3.05 ms |
+| BenchmarkBytecodeGlobalScopeForSum | 1,251.4 ms |  3.43 ms |  3.21 ms |
+|     BenchmarkBytecodeLocalScopeSum |   681.3 ms |  0.95 ms |  0.89 ms |
+|  BenchmarkBytecodeLocalScopeForSum |   824.3 ms |  4.84 ms |  4.52 ms |
