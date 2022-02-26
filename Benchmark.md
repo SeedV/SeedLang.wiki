@@ -14,9 +14,9 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                        Method |           Mean |        Error |       StdDev |
 |------------------------------ |---------------:|-------------:|-------------:|
-|          BenchmarkBytecodeFib |       348.4 μs |      1.28 μs |      1.07 μs |
-|       BenchmarkBytecodeForFib |       327.1 μs |      3.14 μs |      2.94 μs |
-| BenchmarkBytecodeRecursiveFib | 3,904,224.3 μs | 21,923.91 μs | 20,507.63 μs |
+|          BenchmarkBytecodeFib |       327.1 μs |      6.23 μs |      6.67 μs |
+|       BenchmarkBytecodeForFib |       307.4 μs |      6.15 μs |      6.04 μs |
+| BenchmarkBytecodeRecursiveFib | 3,625,297.0 μs | 30,163.03 μs | 25,187.50 μs |
 
 ## Sum
 
@@ -32,8 +32,8 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                             Method |    Mean |    Error |   StdDev |
 |----------------------------------- |--------:|---------:|---------:|
-|                    BenchmarkAstSum | 8.146 s | 0.0676 s | 0.0632 s |
-|    BenchmarkBytecodeGlobalScopeSum | 2.107 s | 0.0084 s | 0.0078 s |
-| BenchmarkBytecodeGlobalScopeForSum | 1.716 s | 0.0104 s | 0.0097 s |
-|     BenchmarkBytecodeLocalScopeSum | 1.510 s | 0.0096 s | 0.0085 s |
-|  BenchmarkBytecodeLocalScopeForSum | 1.282 s | 0.0098 s | 0.0092 s |
+|                    BenchmarkAstSum | 7.531 s | 0.1085 s | 0.1015 s |
+|    BenchmarkBytecodeGlobalScopeSum | 2.038 s | 0.0402 s | 0.0376 s |
+| BenchmarkBytecodeGlobalScopeForSum | 1.637 s | 0.0326 s | 0.0362 s |
+|     BenchmarkBytecodeLocalScopeSum | 1.423 s | 0.0278 s | 0.0457 s |
+|  BenchmarkBytecodeLocalScopeForSum | 1.153 s | 0.0196 s | 0.0173 s |
