@@ -14,9 +14,9 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                        Method |           Mean |        Error |       StdDev |
 |------------------------------ |---------------:|-------------:|-------------:|
-|          BenchmarkBytecodeFib |       335.0 μs |      5.00 μs |      4.68 μs |
-|       BenchmarkBytecodeForFib |       315.2 μs |      3.53 μs |      3.31 μs |
-| BenchmarkBytecodeRecursiveFib | 3,866,956.9 μs | 39,866.53 μs | 37,291.18 μs |
+|          BenchmarkBytecodeFib |       336.9 μs |      3.87 μs |      3.02 μs |
+|       BenchmarkBytecodeForFib |       319.6 μs |      2.87 μs |      2.68 μs |
+| BenchmarkBytecodeRecursiveFib | 3,946,002.6 μs | 55,619.34 μs | 52,026.37 μs |
 
 ## Parser
 
@@ -32,9 +32,9 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                               Method |      Mean |    Error |   StdDev |
 |------------------------------------- |----------:|---------:|---------:|
-|           BenchmarkSyntaxParsePython |  71.89 μs | 1.037 μs | 0.970 μs |
-| BenchmarkParsePythonWithSyntaxErrors |  76.26 μs | 1.479 μs | 1.384 μs |
-|         BenchmarkSemanticParsePython | 383.09 μs | 4.012 μs | 3.753 μs |
+|           BenchmarkSyntaxParsePython |  71.26 μs | 1.405 μs | 2.497 μs |
+| BenchmarkParsePythonWithSyntaxErrors |  80.00 μs | 1.550 μs | 2.223 μs |
+|         BenchmarkSemanticParsePython | 386.38 μs | 7.501 μs | 7.017 μs |
 
 ## Sum
 
@@ -48,10 +48,10 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                             Method |    Mean |    Error |   StdDev |
-|----------------------------------- |--------:|---------:|---------:|
-|                    BenchmarkAstSum | 7.783 s | 0.0640 s | 0.0535 s |
-|    BenchmarkBytecodeGlobalScopeSum | 2.124 s | 0.0419 s | 0.0545 s |
-| BenchmarkBytecodeGlobalScopeForSum | 1.724 s | 0.0327 s | 0.0321 s |
-|     BenchmarkBytecodeLocalScopeSum | 1.617 s | 0.0275 s | 0.0257 s |
-|  BenchmarkBytecodeLocalScopeForSum | 1.291 s | 0.0104 s | 0.0093 s |
+|                             Method |    Mean |    Error |   StdDev |  Median |
+|----------------------------------- |--------:|---------:|---------:|--------:|
+|                    BenchmarkAstSum | 7.919 s | 0.1545 s | 0.2451 s | 8.042 s |
+|    BenchmarkBytecodeGlobalScopeSum | 2.198 s | 0.0063 s | 0.0056 s | 2.199 s |
+| BenchmarkBytecodeGlobalScopeForSum | 1.778 s | 0.0084 s | 0.0078 s | 1.779 s |
+|     BenchmarkBytecodeLocalScopeSum | 1.631 s | 0.0163 s | 0.0153 s | 1.627 s |
+|  BenchmarkBytecodeLocalScopeForSum | 1.328 s | 0.0211 s | 0.0197 s | 1.326 s |
