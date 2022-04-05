@@ -14,9 +14,9 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                        Method |           Mean |       Error |      StdDev |
 |------------------------------ |---------------:|------------:|------------:|
-|          BenchmarkBytecodeFib |       300.3 μs |     0.26 μs |     0.24 μs |
-|       BenchmarkBytecodeForFib |       283.6 μs |     3.23 μs |     3.02 μs |
-| BenchmarkBytecodeRecursiveFib | 3,526,165.0 μs | 5,048.07 μs | 4,721.97 μs |
+|          BenchmarkBytecodeFib |       303.6 μs |     0.48 μs |     0.43 μs |
+|       BenchmarkBytecodeForFib |       285.2 μs |     0.49 μs |     0.46 μs |
+| BenchmarkBytecodeRecursiveFib | 3,390,549.8 μs | 5,711.92 μs | 5,063.46 μs |
 
 ## Parser
 
@@ -32,9 +32,9 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                               Method |      Mean |    Error |   StdDev |
 |------------------------------------- |----------:|---------:|---------:|
-|           BenchmarkSyntaxParsePython |  64.54 μs | 0.786 μs | 0.735 μs |
-| BenchmarkParsePythonWithSyntaxErrors |  66.25 μs | 0.787 μs | 0.697 μs |
-|         BenchmarkSemanticParsePython | 352.76 μs | 6.306 μs | 5.898 μs |
+|           BenchmarkSyntaxParsePython |  61.06 μs | 1.162 μs | 1.087 μs |
+| BenchmarkParsePythonWithSyntaxErrors |  64.35 μs | 0.592 μs | 0.554 μs |
+|         BenchmarkSemanticParsePython | 347.00 μs | 2.955 μs | 2.764 μs |
 
 ## Sum
 
@@ -50,8 +50,8 @@ Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                             Method |    Mean |    Error |   StdDev |
 |----------------------------------- |--------:|---------:|---------:|
-|                    BenchmarkAstSum | 7.109 s | 0.0282 s | 0.0264 s |
-|    BenchmarkBytecodeGlobalScopeSum | 1.782 s | 0.0016 s | 0.0015 s |
-| BenchmarkBytecodeGlobalScopeForSum | 1.504 s | 0.0066 s | 0.0061 s |
-|     BenchmarkBytecodeLocalScopeSum | 1.334 s | 0.0044 s | 0.0037 s |
-|  BenchmarkBytecodeLocalScopeForSum | 1.167 s | 0.0014 s | 0.0012 s |
+|                    BenchmarkAstSum | 8.322 s | 0.0274 s | 0.0257 s |
+|    BenchmarkBytecodeGlobalScopeSum | 1.791 s | 0.0008 s | 0.0007 s |
+| BenchmarkBytecodeGlobalScopeForSum | 1.525 s | 0.0009 s | 0.0007 s |
+|     BenchmarkBytecodeLocalScopeSum | 1.324 s | 0.0017 s | 0.0015 s |
+|  BenchmarkBytecodeLocalScopeForSum | 1.178 s | 0.0013 s | 0.0011 s |
