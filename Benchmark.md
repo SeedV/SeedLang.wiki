@@ -5,43 +5,43 @@
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.300
   [Host]     : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
   DefaultJob : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
 
 
 ```
-|                        Method |           Mean |       Error |      StdDev |
-|------------------------------ |---------------:|------------:|------------:|
-|          BenchmarkBytecodeFib |       305.3 μs |     0.76 μs |     0.67 μs |
-|       BenchmarkBytecodeForFib |       289.1 μs |     0.23 μs |     0.20 μs |
-| BenchmarkBytecodeRecursiveFib | 3,427,102.5 μs | 4,817.93 μs | 4,506.69 μs |
+|                        Method |           Mean |        Error |       StdDev |
+|------------------------------ |---------------:|-------------:|-------------:|
+|          BenchmarkBytecodeFib |       432.8 μs |      6.92 μs |      6.13 μs |
+|       BenchmarkBytecodeForFib |       407.8 μs |      7.84 μs |      7.34 μs |
+| BenchmarkBytecodeRecursiveFib | 4,671,365.5 μs | 30,342.83 μs | 26,898.13 μs |
 
 ## Parser
 
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.300
   [Host]     : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
   DefaultJob : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
 
 
 ```
-|                               Method |     Mean |   Error |  StdDev |
-|------------------------------------- |---------:|--------:|--------:|
-|           BenchmarkSyntaxParsePython | 160.9 μs | 0.72 μs | 0.67 μs |
-| BenchmarkParsePythonWithSyntaxErrors | 160.8 μs | 0.60 μs | 0.56 μs |
-|         BenchmarkSemanticParsePython | 635.5 μs | 0.88 μs | 0.78 μs |
+|                               Method |     Mean |    Error |   StdDev |
+|------------------------------------- |---------:|---------:|---------:|
+|           BenchmarkSyntaxParsePython | 233.5 μs |  4.01 μs |  3.75 μs |
+| BenchmarkParsePythonWithSyntaxErrors | 236.0 μs |  1.99 μs |  1.76 μs |
+|         BenchmarkSemanticParsePython | 874.1 μs | 11.63 μs | 10.31 μs |
 
 ## Sum
 
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.300
   [Host]     : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
   DefaultJob : .NET 6.0.5 (6.0.522.21309), X64 RyuJIT
@@ -50,7 +50,7 @@ Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                             Method |    Mean |    Error |   StdDev |
 |----------------------------------- |--------:|---------:|---------:|
-|    BenchmarkBytecodeGlobalScopeSum | 1.634 s | 0.0041 s | 0.0038 s |
-| BenchmarkBytecodeGlobalScopeForSum | 1.456 s | 0.0034 s | 0.0030 s |
-|     BenchmarkBytecodeLocalScopeSum | 1.083 s | 0.0025 s | 0.0023 s |
-|  BenchmarkBytecodeLocalScopeForSum | 1.036 s | 0.0039 s | 0.0033 s |
+|    BenchmarkBytecodeGlobalScopeSum | 2.609 s | 0.0508 s | 0.0476 s |
+| BenchmarkBytecodeGlobalScopeForSum | 2.129 s | 0.0100 s | 0.0089 s |
+|     BenchmarkBytecodeLocalScopeSum | 1.507 s | 0.0270 s | 0.0253 s |
+|  BenchmarkBytecodeLocalScopeForSum | 1.373 s | 0.0146 s | 0.0136 s |
