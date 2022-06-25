@@ -12,11 +12,11 @@ Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                        Method |           Mean |        Error |        StdDev |
-|------------------------------ |---------------:|-------------:|--------------:|
-|          BenchmarkBytecodeFib |       400.2 μs |      7.17 μs |       6.71 μs |
-|       BenchmarkBytecodeForFib |       405.8 μs |      7.97 μs |       7.83 μs |
-| BenchmarkBytecodeRecursiveFib | 4,199,062.9 μs | 82,687.12 μs | 131,150.54 μs |
+|                Method |           Mean |        Error |       StdDev |
+|---------------------- |---------------:|-------------:|-------------:|
+|          BenchmarkFib |       332.8 μs |      6.56 μs |     10.22 μs |
+|       BenchmarkForFib |       324.1 μs |      6.31 μs |      9.25 μs |
+| BenchmarkRecursiveFib | 3,607,421.5 μs | 71,811.03 μs | 76,837.00 μs |
 
 ## Parser
 
@@ -30,11 +30,11 @@ Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                               Method |     Mean |    Error |  StdDev |
-|------------------------------------- |---------:|---------:|--------:|
-|           BenchmarkSyntaxParsePython | 208.1 μs |  3.97 μs | 3.90 μs |
-| BenchmarkParsePythonWithSyntaxErrors | 213.6 μs |  3.95 μs | 3.70 μs |
-|         BenchmarkSemanticParsePython | 790.7 μs | 11.11 μs | 9.85 μs |
+|                               Method |     Mean |    Error |   StdDev |
+|------------------------------------- |---------:|---------:|---------:|
+|           BenchmarkSyntaxParsePython | 206.1 μs |  3.97 μs |  5.16 μs |
+| BenchmarkParsePythonWithSyntaxErrors | 193.6 μs |  3.52 μs |  4.58 μs |
+|         BenchmarkSemanticParsePython | 678.4 μs | 13.22 μs | 15.74 μs |
 
 ## Sum
 
@@ -48,9 +48,14 @@ Intel Xeon CPU E5-2673 v4 2.30GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                             Method |    Mean |    Error |   StdDev |  Median |
-|----------------------------------- |--------:|---------:|---------:|--------:|
-|    BenchmarkBytecodeGlobalScopeSum | 2.124 s | 0.0416 s | 0.0623 s | 2.118 s |
-| BenchmarkBytecodeGlobalScopeForSum | 1.898 s | 0.0376 s | 0.0489 s | 1.909 s |
-|     BenchmarkBytecodeLocalScopeSum | 1.253 s | 0.0225 s | 0.0308 s | 1.250 s |
-|  BenchmarkBytecodeLocalScopeForSum | 1.249 s | 0.0249 s | 0.0532 s | 1.230 s |
+|                                                Method |        Mean |      Error |     StdDev |  Ratio | RatioSD |
+|------------------------------------------------------ |------------:|-----------:|-----------:|-------:|--------:|
+|                                    BenchmarkCSharpSum |    13.64 ms |   0.270 ms |   0.412 ms |   1.00 |    0.00 |
+|                               BenchmarkGlobalScopeSum | 1,795.03 ms |  35.004 ms |  44.269 ms | 131.74 |    5.48 |
+|                            BenchmarkGlobalScopeForSum | 1,541.17 ms |  30.556 ms |  40.791 ms | 113.26 |    4.49 |
+|                                BenchmarkLocalScopeSum | 1,110.98 ms |  21.530 ms |  27.229 ms |  81.53 |    3.19 |
+|                             BenchmarkLocalScopeForSum | 1,047.42 ms |  19.020 ms |  15.883 ms |  77.51 |    2.48 |
+|    BenchmarkGlobalScopeSumWithVariableTrackingEnabled | 6,052.12 ms | 119.027 ms | 211.570 ms | 447.09 |   22.14 |
+| BenchmarkGlobalScopeForSumWithVariableTrackingEnabled | 4,290.69 ms |  84.987 ms | 163.741 ms | 314.15 |   16.71 |
+|     BenchmarkLocalScopeSumWithVariableTrackingEnabled | 1,114.28 ms |  17.238 ms |  14.395 ms |  82.47 |    2.98 |
+|  BenchmarkLocalScopeForSumWithVariableTrackingEnabled | 1,018.31 ms |  16.748 ms |  15.666 ms |  74.98 |    2.26 |
