@@ -5,7 +5,7 @@
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.302
   [Host]     : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
   DefaultJob : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
@@ -14,48 +14,48 @@ Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                Method |           Mean |        Error |       StdDev |
 |---------------------- |---------------:|-------------:|-------------:|
-|          BenchmarkFib |       327.5 μs |      6.47 μs |      6.05 μs |
-|       BenchmarkForFib |       307.7 μs |      5.74 μs |      5.37 μs |
-| BenchmarkRecursiveFib | 3,299,028.1 μs | 53,597.53 μs | 47,512.82 μs |
+|          BenchmarkFib |       354.2 μs |      1.69 μs |      1.58 μs |
+|       BenchmarkForFib |       327.7 μs |      0.61 μs |      0.54 μs |
+| BenchmarkRecursiveFib | 3,584,901.9 μs | 15,579.16 μs | 13,009.30 μs |
 
 ## Parser
 
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.302
   [Host]     : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
   DefaultJob : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
 
 
 ```
-|                               Method |     Mean |    Error |  StdDev |
-|------------------------------------- |---------:|---------:|--------:|
-|           BenchmarkSyntaxParsePython | 161.9 μs |  3.04 μs | 4.56 μs |
-| BenchmarkParsePythonWithSyntaxErrors | 167.4 μs |  2.99 μs | 3.32 μs |
-|         BenchmarkSemanticParsePython | 657.4 μs | 10.17 μs | 8.49 μs |
+|                               Method |     Mean |   Error |  StdDev |
+|------------------------------------- |---------:|--------:|--------:|
+|           BenchmarkSyntaxParsePython | 166.6 μs | 0.76 μs | 0.71 μs |
+| BenchmarkParsePythonWithSyntaxErrors | 170.3 μs | 0.46 μs | 0.41 μs |
+|         BenchmarkSemanticParsePython | 700.0 μs | 1.15 μs | 1.08 μs |
 
 ## Sum
 
 ``` ini
 
 BenchmarkDotNet=v0.13.1, OS=ubuntu 20.04
-Intel Xeon Platinum 8171M CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
+Intel Xeon Platinum 8272CL CPU 2.60GHz, 1 CPU, 2 logical and 2 physical cores
 .NET SDK=6.0.302
   [Host]     : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
   DefaultJob : .NET 6.0.7 (6.0.722.32202), X64 RyuJIT
 
 
 ```
-|                                                Method |        Mean |      Error |     StdDev |  Ratio | RatioSD |
-|------------------------------------------------------ |------------:|-----------:|-----------:|-------:|--------:|
-|                                    BenchmarkCSharpSum |    13.13 ms |   0.254 ms |   0.339 ms |   1.00 |    0.00 |
-|                               BenchmarkGlobalScopeSum | 1,753.59 ms |  29.736 ms |  27.815 ms | 134.08 |    4.03 |
-|                            BenchmarkGlobalScopeForSum | 1,422.63 ms |  19.681 ms |  18.410 ms | 108.78 |    2.98 |
-|                                BenchmarkLocalScopeSum | 1,304.88 ms |  24.569 ms |  30.173 ms |  99.46 |    4.10 |
-|                             BenchmarkLocalScopeForSum | 1,222.60 ms |  17.549 ms |  16.415 ms |  93.48 |    2.59 |
-|    BenchmarkGlobalScopeSumWithVariableTrackingEnabled | 5,318.72 ms | 101.748 ms | 149.141 ms | 406.94 |   12.29 |
-| BenchmarkGlobalScopeForSumWithVariableTrackingEnabled | 3,024.20 ms |  51.003 ms |  54.573 ms | 229.40 |    7.26 |
-|     BenchmarkLocalScopeSumWithVariableTrackingEnabled | 2,521.83 ms |  38.179 ms |  33.845 ms | 192.90 |    4.39 |
-|  BenchmarkLocalScopeForSumWithVariableTrackingEnabled | 2,482.94 ms |  28.528 ms |  22.273 ms | 189.10 |    3.78 |
+|                                                Method |        Mean |     Error |    StdDev |  Ratio | RatioSD |
+|------------------------------------------------------ |------------:|----------:|----------:|-------:|--------:|
+|                                    BenchmarkCSharpSum |    15.45 ms |  0.209 ms |  0.196 ms |   1.00 |    0.00 |
+|                               BenchmarkGlobalScopeSum | 1,902.62 ms |  3.000 ms |  2.806 ms | 123.15 |    1.63 |
+|                            BenchmarkGlobalScopeForSum | 1,565.23 ms |  1.102 ms |  0.860 ms | 101.50 |    1.30 |
+|                                BenchmarkLocalScopeSum | 1,405.09 ms |  3.563 ms |  3.158 ms |  90.99 |    1.18 |
+|                             BenchmarkLocalScopeForSum | 1,334.24 ms |  0.665 ms |  0.519 ms |  86.52 |    1.08 |
+|    BenchmarkGlobalScopeSumWithVariableTrackingEnabled | 5,775.29 ms | 96.766 ms | 90.515 ms | 373.81 |    7.38 |
+| BenchmarkGlobalScopeForSumWithVariableTrackingEnabled | 3,410.58 ms | 68.131 ms | 81.105 ms | 219.45 |    5.33 |
+|     BenchmarkLocalScopeSumWithVariableTrackingEnabled | 2,758.50 ms | 11.654 ms | 10.331 ms | 178.64 |    2.42 |
+|  BenchmarkLocalScopeForSumWithVariableTrackingEnabled | 2,703.81 ms |  6.251 ms |  5.541 ms | 175.10 |    2.20 |
