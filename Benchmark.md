@@ -14,9 +14,9 @@ Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                Method |           Mean |        Error |       StdDev |
 |---------------------- |---------------:|-------------:|-------------:|
-|          BenchmarkFib |       347.9 μs |      2.84 μs |      2.51 μs |
-|       BenchmarkForFib |       322.6 μs |      0.20 μs |      0.18 μs |
-| BenchmarkRecursiveFib | 3,374,275.3 μs | 56,060.55 μs | 52,439.07 μs |
+|          BenchmarkFib |       347.8 μs |      0.25 μs |      0.22 μs |
+|       BenchmarkForFib |       328.9 μs |      3.36 μs |      3.14 μs |
+| BenchmarkRecursiveFib | 3,259,731.3 μs | 14,228.33 μs | 12,613.05 μs |
 
 ## Parser
 
@@ -32,9 +32,9 @@ Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
 ```
 |                               Method |     Mean |   Error |  StdDev |
 |------------------------------------- |---------:|--------:|--------:|
-|           BenchmarkSyntaxParsePython | 158.4 μs | 0.91 μs | 0.71 μs |
-| BenchmarkParsePythonWithSyntaxErrors | 163.8 μs | 0.56 μs | 0.50 μs |
-|         BenchmarkSemanticParsePython | 703.4 μs | 2.23 μs | 1.98 μs |
+|           BenchmarkSyntaxParsePython | 161.4 μs | 0.83 μs | 0.78 μs |
+| BenchmarkParsePythonWithSyntaxErrors | 161.0 μs | 0.73 μs | 0.68 μs |
+|         BenchmarkSemanticParsePython | 685.6 μs | 1.04 μs | 0.87 μs |
 
 ## Sum
 
@@ -48,14 +48,14 @@ Intel Xeon Platinum 8370C CPU 2.80GHz, 1 CPU, 2 logical and 2 physical cores
 
 
 ```
-|                                                Method |        Mean |    Error |   StdDev |  Ratio | RatioSD |
-|------------------------------------------------------ |------------:|---------:|---------:|-------:|--------:|
-|                                    BenchmarkCSharpSum |    19.06 ms | 0.004 ms | 0.003 ms |   1.00 |    0.00 |
-|                               BenchmarkGlobalScopeSum | 1,482.88 ms | 7.065 ms | 6.609 ms |  77.81 |    0.34 |
-|                            BenchmarkGlobalScopeForSum | 1,508.52 ms | 1.959 ms | 1.737 ms |  79.15 |    0.10 |
-|                                BenchmarkLocalScopeSum | 1,042.39 ms | 2.800 ms | 2.620 ms |  54.69 |    0.14 |
-|                             BenchmarkLocalScopeForSum | 1,242.80 ms | 3.033 ms | 2.837 ms |  65.21 |    0.15 |
-|    BenchmarkGlobalScopeSumWithVariableTrackingEnabled | 5,493.14 ms | 9.192 ms | 8.598 ms | 288.22 |    0.46 |
-| BenchmarkGlobalScopeForSumWithVariableTrackingEnabled | 3,260.47 ms | 1.979 ms | 1.652 ms | 171.08 |    0.10 |
-|     BenchmarkLocalScopeSumWithVariableTrackingEnabled | 2,140.17 ms | 3.121 ms | 2.919 ms | 112.29 |    0.15 |
-|  BenchmarkLocalScopeForSumWithVariableTrackingEnabled | 2,222.34 ms | 6.174 ms | 5.775 ms | 116.61 |    0.31 |
+|                                                Method |        Mean |     Error |    StdDev |  Ratio | RatioSD |
+|------------------------------------------------------ |------------:|----------:|----------:|-------:|--------:|
+|                                    BenchmarkCSharpSum |    19.05 ms |  0.002 ms |  0.001 ms |   1.00 |    0.00 |
+|                               BenchmarkGlobalScopeSum | 1,471.70 ms |  3.081 ms |  2.731 ms |  77.25 |    0.15 |
+|                            BenchmarkGlobalScopeForSum | 1,504.10 ms |  2.936 ms |  2.603 ms |  78.92 |    0.12 |
+|                                BenchmarkLocalScopeSum | 1,043.27 ms |  1.836 ms |  1.534 ms |  54.75 |    0.08 |
+|                             BenchmarkLocalScopeForSum | 1,240.15 ms |  3.193 ms |  2.987 ms |  65.10 |    0.16 |
+|    BenchmarkGlobalScopeSumWithVariableTrackingEnabled | 5,516.70 ms | 18.601 ms | 15.533 ms | 289.53 |    0.82 |
+| BenchmarkGlobalScopeForSumWithVariableTrackingEnabled | 3,254.23 ms |  4.375 ms |  4.093 ms | 170.73 |    0.15 |
+|     BenchmarkLocalScopeSumWithVariableTrackingEnabled | 2,086.13 ms |  3.108 ms |  2.907 ms | 109.49 |    0.17 |
+|  BenchmarkLocalScopeForSumWithVariableTrackingEnabled | 2,207.53 ms |  3.780 ms |  3.351 ms | 115.87 |    0.17 |
